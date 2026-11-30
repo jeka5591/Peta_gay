@@ -1,0 +1,966 @@
+.frame {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 2192px;
+  min-height: 1160px;
+  position: relative;
+}
+
+.frame .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2192px;
+  height: 1160px;
+  background-color: #d9d9d9;
+}
+
+.frame .div {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2192px;
+  height: 1160px;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 0, 201, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+
+.frame .star {
+  position: absolute;
+  top: 117px;
+  left: 341px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .img {
+  position: absolute;
+  top: 356px;
+  left: 668px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-2 {
+  position: absolute;
+  top: 557px;
+  left: 130px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-3 {
+  position: absolute;
+  top: 524px;
+  left: 1131px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-4 {
+  position: absolute;
+  top: 457px;
+  left: 1638px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-5 {
+  position: absolute;
+  top: 614px;
+  left: 1404px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-6 {
+  position: absolute;
+  top: 117px;
+  left: 1162px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-7 {
+  position: absolute;
+  top: 213px;
+  left: 1959px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-8 {
+  position: absolute;
+  top: 253px;
+  left: 848px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .star-9 {
+  position: absolute;
+  top: 496px;
+  left: 565px;
+  width: 58px;
+  height: 55px;
+}
+
+.frame .group {
+  position: absolute;
+  top: 0;
+  left: 1858px;
+  width: 334px;
+  height: 400px;
+}
+
+.frame .group-2 {
+  position: absolute;
+  top: 0;
+  left: 1791px;
+  width: 401px;
+  height: 437px;
+}
+
+.frame .rectangle-2 {
+  position: absolute;
+  top: 32px;
+  left: 30px;
+  width: 2126px;
+  height: 116px;
+  background-color: #44444433;
+  border-radius: 31px;
+  backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 1px 0 0 rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+    inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.frame .rectangle-3 {
+  position: absolute;
+  top: 202px;
+  left: 30px;
+  width: 682px;
+  height: 500px;
+  background-color: #44444433;
+  border-radius: 31px;
+  backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 1px 0 0 rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+    inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.frame .rectangle-4 {
+  position: absolute;
+  top: 265px;
+  left: 344px;
+  width: 310px;
+  height: 96px;
+  background-color: #44444433;
+  border-radius: 31px;
+  backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 1px 0 0 rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+    inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.frame .rectangle-5 {
+  position: absolute;
+  top: 210px;
+  left: 752px;
+  width: 682px;
+  height: 390px;
+  background-color: #44444433;
+  border-radius: 31px;
+  backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 1px 0 0 rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+    inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.frame .rectangle-6 {
+  position: absolute;
+  top: 217px;
+  left: 1474px;
+  width: 682px;
+  height: 127px;
+  background-color: #44444433;
+  border-radius: 31px;
+  backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 1px 0 0 rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+    inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.frame .group-3 {
+  position: absolute;
+  width: 302px;
+  height: 90px;
+  top: 45px;
+  left: 42px;
+}
+
+.frame .rectangle-7 {
+  position: absolute;
+  top: 271px;
+  left: 41px;
+  width: 32px;
+  height: 365px;
+  background-color: #0800ff;
+}
+
+.frame .rectangle-8 {
+  position: absolute;
+  top: 272px;
+  left: 666px;
+  width: 32px;
+  height: 364px;
+  background-color: #0800ff;
+}
+
+.frame .rectangle-9 {
+  position: absolute;
+  top: 401px;
+  left: 354px;
+  width: 32px;
+  height: 550px;
+  background-color: #0800ff;
+  transform: rotate(90deg);
+}
+
+.frame .rectangle-10 {
+  position: absolute;
+  top: -41px;
+  left: 352px;
+  width: 32px;
+  height: 547px;
+  background-color: #0800ff;
+  transform: rotate(90deg);
+}
+
+.frame .ellipse {
+  position: absolute;
+  top: 244px;
+  left: 41px;
+  width: 112px;
+  height: 112px;
+}
+
+.frame .ellipse-2 {
+  position: absolute;
+  top: 636px;
+  left: 41px;
+  width: 56px;
+  height: 56px;
+}
+
+.frame .ellipse-3 {
+  position: absolute;
+  top: 217px;
+  left: 41px;
+  width: 56px;
+  height: 56px;
+}
+
+.frame .ellipse-4 {
+  position: absolute;
+  top: 636px;
+  left: 642px;
+  width: 56px;
+  height: 56px;
+}
+
+.frame .ellipse-5 {
+  position: absolute;
+  top: 217px;
+  left: 642px;
+  width: 56px;
+  height: 56px;
+}
+
+.frame .ellipse-6 {
+  position: absolute;
+  top: 221px;
+  left: 39px;
+  width: 94px;
+  height: 60px;
+}
+
+.frame .ellipse-7 {
+  position: absolute;
+  top: 279px;
+  left: 43px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-8 {
+  position: absolute;
+  top: 280px;
+  left: 40px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-9 {
+  position: absolute;
+  top: 278px;
+  left: 46px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-10 {
+  position: absolute;
+  top: 277px;
+  left: 50px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-11 {
+  position: absolute;
+  top: 276px;
+  left: 53px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-12 {
+  position: absolute;
+  top: 275px;
+  left: 57px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-13 {
+  position: absolute;
+  top: 274px;
+  left: 60px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-14 {
+  position: absolute;
+  top: 273px;
+  left: 64px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-15 {
+  position: absolute;
+  top: 213px;
+  left: 40px;
+  width: 19px;
+  height: 19px;
+  background-color: #ffffff;
+  border-radius: 9.74px;
+}
+
+.frame .ellipse-16 {
+  position: absolute;
+  top: 272px;
+  left: 68px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-17 {
+  position: absolute;
+  top: 271px;
+  left: 71px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-18 {
+  position: absolute;
+  top: 270px;
+  left: 75px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-19 {
+  position: absolute;
+  top: 269px;
+  left: 78px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-20 {
+  position: absolute;
+  top: 268px;
+  left: 82px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-21 {
+  position: absolute;
+  top: 267px;
+  left: 85px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-22 {
+  position: absolute;
+  top: 266px;
+  left: 89px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-23 {
+  position: absolute;
+  top: 265px;
+  left: 93px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-24 {
+  position: absolute;
+  top: 264px;
+  left: 96px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-25 {
+  position: absolute;
+  top: 263px;
+  left: 100px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-26 {
+  position: absolute;
+  top: 262px;
+  left: 103px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-27 {
+  position: absolute;
+  top: 261px;
+  left: 107px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-28 {
+  position: absolute;
+  top: 260px;
+  left: 110px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-29 {
+  position: absolute;
+  top: 259px;
+  left: 114px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-30 {
+  position: absolute;
+  top: 258px;
+  left: 118px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-31 {
+  position: absolute;
+  top: 257px;
+  left: 121px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-32 {
+  position: absolute;
+  top: 256px;
+  left: 125px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-33 {
+  position: absolute;
+  top: 255px;
+  left: 128px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .ellipse-34 {
+  position: absolute;
+  top: 255px;
+  left: 129px;
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 2.76px;
+}
+
+.frame .polygon {
+  position: absolute;
+  top: 219px;
+  left: 47px;
+  width: 36px;
+  height: 36px;
+}
+
+.frame .image {
+  position: absolute;
+  top: 494px;
+  left: 94px;
+  width: 479px;
+  height: 139px;
+}
+
+.frame .img-2 {
+  position: absolute;
+  top: 249px;
+  left: 829px;
+  width: 528px;
+  height: 299px;
+}
+
+.frame .image-2 {
+  position: absolute;
+  top: 305px;
+  left: 369px;
+  width: 191px;
+  height: 22px;
+}
+
+.frame .image-3 {
+  position: absolute;
+  top: 268px;
+  left: 1613px;
+  width: 396px;
+  height: 30px;
+}
+
+.frame .ellipse-wrapper {
+  position: absolute;
+  top: 235px;
+  left: 1497px;
+  width: 87px;
+  height: 87px;
+  display: flex;
+  background-color: #ff0606;
+  border-radius: 43.5px;
+}
+
+.frame .ellipse-35 {
+  width: 87px;
+  height: 87px;
+  background-color: #ff060633;
+  border-radius: 43.5px;
+  backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 1px 0 0 rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+    inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.frame .exclude {
+  position: absolute;
+  top: 295px;
+  left: 579px;
+  width: 32px;
+  height: 44px;
+}
+
+.frame .exclude-2 {
+  position: absolute;
+  top: 286px;
+  left: 593px;
+  width: 32px;
+  height: 44px;
+}
+
+.frame .ellipse-36 {
+  position: absolute;
+  top: 926px;
+  left: -100px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-37 {
+  position: absolute;
+  top: 986px;
+  left: 194px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-38 {
+  position: absolute;
+  top: 1046px;
+  left: 488px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-39 {
+  position: absolute;
+  top: 1020px;
+  left: 776px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-40 {
+  position: absolute;
+  top: 994px;
+  left: 1064px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-41 {
+  position: absolute;
+  top: 986px;
+  left: 1250px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-42 {
+  position: absolute;
+  top: 976px;
+  left: 1640px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-43 {
+  position: absolute;
+  top: 976px;
+  left: 2012px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-44 {
+  position: absolute;
+  top: 916px;
+  left: 1394px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .ellipse-45 {
+  position: absolute;
+  top: 943px;
+  left: 482px;
+  width: 448px;
+  height: 448px;
+  background-color: #ffffff;
+  border-radius: 224px;
+}
+
+.frame .rectangle-11 {
+  position: absolute;
+  top: 846px;
+  left: 2137px;
+  width: 55px;
+  height: 314px;
+}
+
+.frame .polygon-2 {
+  position: absolute;
+  top: 796px;
+  left: 2036px;
+  width: 156px;
+  height: 270px;
+}
+
+.frame .polygon-3 {
+  position: absolute;
+  top: 646px;
+  left: 2036px;
+  width: 156px;
+  height: 270px;
+}
+
+.frame .polygon-4 {
+  position: absolute;
+  top: 496px;
+  left: 2036px;
+  width: 156px;
+  height: 270px;
+}
+
+.frame .star-10 {
+  position: absolute;
+  top: 423px;
+  left: 2143px;
+  width: 49px;
+  height: 108px;
+}
+
+.frame .ellipse-46 {
+  position: absolute;
+  top: 1038px;
+  left: 2061px;
+  width: 17px;
+  height: 17px;
+  background-color: #ff0000;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-47 {
+  position: absolute;
+  top: 1028px;
+  left: 2143px;
+  width: 17px;
+  height: 17px;
+  background-color: #ff0000;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-48 {
+  position: absolute;
+  top: 670px;
+  left: 2160px;
+  width: 17px;
+  height: 17px;
+  background-color: #ff0000;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-49 {
+  position: absolute;
+  top: 994px;
+  left: 2111px;
+  width: 17px;
+  height: 17px;
+  background-color: #0021ff;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-50 {
+  position: absolute;
+  top: 727px;
+  left: 2126px;
+  width: 17px;
+  height: 17px;
+  background-color: #0021ff;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-51 {
+  position: absolute;
+  top: 874px;
+  left: 2088px;
+  width: 17px;
+  height: 17px;
+  background-color: #0021ff;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-52 {
+  position: absolute;
+  top: 950px;
+  left: 2160px;
+  width: 17px;
+  height: 17px;
+  background-color: #ff8800;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-53 {
+  position: absolute;
+  top: 826px;
+  left: 2155px;
+  width: 17px;
+  height: 17px;
+  background-color: #ff8800;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-54 {
+  position: absolute;
+  top: 546px;
+  left: 2168px;
+  width: 17px;
+  height: 17px;
+  background-color: #ff8800;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-55 {
+  position: absolute;
+  top: 882px;
+  left: 2143px;
+  width: 17px;
+  height: 17px;
+  background-color: #ffcc00;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-56 {
+  position: absolute;
+  top: 659px;
+  left: 2118px;
+  width: 16px;
+  height: 16px;
+  background-color: #ffcc00;
+  border-radius: 8px;
+}
+
+.frame .ellipse-57 {
+  position: absolute;
+  top: 597px;
+  left: 2172px;
+  width: 17px;
+  height: 17px;
+  background-color: #ffcc00;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-58 {
+  position: absolute;
+  top: 814px;
+  left: 2126px;
+  width: 17px;
+  height: 17px;
+  background-color: #44ff00;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-59 {
+  position: absolute;
+  top: 994px;
+  left: 2169px;
+  width: 17px;
+  height: 17px;
+  background-color: #44ff00;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-60 {
+  position: absolute;
+  top: 722px;
+  left: 2160px;
+  width: 17px;
+  height: 17px;
+  background-color: #44ff00;
+  border-radius: 8.5px;
+}
+
+.frame .ellipse-61 {
+  position: absolute;
+  top: 727px;
+  left: 2082px;
+  width: 17px;
+  height: 17px;
+  background-color: #44ff00;
+  border-radius: 8.5px;
+}
